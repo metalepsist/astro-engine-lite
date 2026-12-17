@@ -6,7 +6,11 @@ It prints the computed chart as JSON.
 """
 
 import sys
-from pathlib import Path
+
+# Keep the installed skill folder clean: do not write __pycache__ files next to it.
+sys.dont_write_bytecode = True
+
+from pathlib import Path  # noqa: E402
 
 # The package folder sits beside this file. Python prefers a package folder over a
 # module of the same name, so the import below loads the package, not this file.
