@@ -77,8 +77,7 @@ Health questions map to the **6th house** (chronic habits, daily body maintenanc
 - Always name the **path through** (concrete habits that help) — never predict disease as a fixed outcome.
 
 ### The zodiac-anatomy map (deep medical astrology)
-Each sign rules a body region; the engine's `ANATOMY` table gives the full
-mapping. The body systems and regions most emphasised in a chart are the ones
+Each sign rules a body region (classical rulerships). The body systems and regions most emphasised in a chart are the ones
 the person should consciously maintain:
 
 - **Aries** — head, brain, eyes, adrenals (nervous / acute inflammation)
@@ -101,7 +100,6 @@ the person should consciously maintain:
 - Prefer **Moon in a fixed sign** (Taurus, Leo, Scorpio, Aquarius) for stable outcomes
 - **Waning Moon** preferred for surgery (less vital force bleeding out)
 - **Mars afflicting Moon or Asc ruler** = higher risk of complications; defer
-The engine's `anatomy_chart(planets_block)` flags afflicted regions and the surgery-avoidance rule.
 
 ### Diet & lifestyle by chart (classical guidance)
 - **Aries / Mars-prominent** → cooling diet, less red meat, rhythmic exercise
@@ -135,22 +133,7 @@ For "when should I do X?", Western electional rules:
 - For **moving house** → Moon in a fixed sign (Taurus, Leo, Scorpio, Aquarius) for stability.
 - For **surgery** → see §9 above.
 
-For Vedic muhurta rules (Pushya, Rohini, Hasta nakshatras; Rahu Kalam avoidance; weekday + hora combinations), see `specialty-systems.md §3`.
-
-## 11. Lost-object guidance (when the question is "where is my ___?")
-
-For simple lost-object questions, the agent can run a quick horary chart
-(`mode:"horary"`) and read the 4th house:
-- **Fire sign on 4th** → near heat (kitchen, fireplace), high places, east-facing rooms
-- **Earth sign on 4th** → on the ground, in storage, in soil or wood, low shelves
-- **Air sign on 4th** → where air moves (windows, vents), on paper, in books
-- **Water sign on 4th** → near water (sink, bathroom), in containers, dark damp places
-
-**Moon's last separating aspect** before changing sign = direction relative to
-where you are now. The querent still has to walk through the space — the chart
-gives the *element and direction*, not the exact GPS. Be honest about this
-limit; the level of specificity a real "where is it?" question needs is
-beyond any chart.
+For Vedic muhurta rules (Pushya, Rohini, Hasta nakshatras; Rahu Kalam avoidance; weekday + hora combinations), see `synastry-and-timing.md §C`.
 
 ## Reading recipe
 1. State the Big Three as a living negotiation.
@@ -160,6 +143,5 @@ beyond any chart.
 5. If timing was asked: overlay current transits + the cycle they're in.
 6. End with the growth edge (North Node) and one concrete action.
 7. **Health reading**: map to 1st/6th/8th/12th, name the Saturn/Mars/Chiron indicators, give the constructive habit — never the diagnosis.
-8. **Surgery timing**: use `anatomy_chart` to flag afflicted regions; the rule is "no elective surgery when Moon is in the sign of the body part."
+8. **Surgery timing**: map the body part to its sign (the zodiac-anatomy map above); the rule is "no elective surgery when Moon is in the sign of the body part."
 9. **Electional question**: identify the ruling house, find candidate dates, rule out Mercury Rx / lunar eclipse / VoC Moon, give 2-3 ranked windows.
-10. **Lost-object question**: run `mode:"horary"`, read the 4th-house element + Moon's last aspect; frame as guidance, not GPS.

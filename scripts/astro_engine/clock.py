@@ -1,7 +1,7 @@
 """The engine's notion of "now".
 
-Several outputs depend on the current date (which dasha / luck pillar is
-current, Sade Sati, Tai Sui, ages, default transit dates). They all read the
+Several outputs depend on the current date (which dasha is current,
+Sade Sati, ages, default transit dates). They all read the
 time through :func:`now`, so callers and tests can pin it with :func:`frozen`.
 """
 

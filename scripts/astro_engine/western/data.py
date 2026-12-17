@@ -197,61 +197,6 @@ NODE_RETURN_AGES = [
 ]  # ~18.6 yr nodal cycle (incl. ~mid 'nodal reversal')
 
 
-# Western anatomy — zodiac sign → body part (classical rulerships)
-# Used in medical astrology: avoid surgery when Moon transits the sign ruling
-# the body part, and to read which body systems a chart emphasises.
-ANATOMY = {
-    "Aries": {
-        "region": "head, brain, eyes, face, adrenals",
-        "system": "nervous / muscular, acute inflammation, fevers",
-    },
-    "Taurus": {
-        "region": "neck, throat, vocal cords, thyroid, jaw, ears",
-        "system": "throat, lymphatic, lower jaw",
-    },
-    "Gemini": {
-        "region": "lungs, shoulders, arms, hands, nervous system",
-        "system": "respiratory, peripheral nerves",
-    },
-    "Cancer": {
-        "region": "chest, breasts, stomach, ribs, womb, lymph",
-        "system": "digestion, fluids, the body's emotional barometer",
-    },
-    "Leo": {
-        "region": "heart, upper back, spine, circulation",
-        "system": "cardiovascular, vitality",
-    },
-    "Virgo": {
-        "region": "abdomen, intestines, spleen, solar plexus, hands",
-        "system": "digestive, assimilation, hygiene, daily routine",
-    },
-    "Libra": {
-        "region": "kidneys, lower back, adrenals, skin, buttocks",
-        "system": "filtration, balance, glucose regulation",
-    },
-    "Scorpio": {
-        "region": "reproductive organs, bladder, rectum, pelvis, nose",
-        "system": "eliminative, sexual, transformative",
-    },
-    "Sagittarius": {
-        "region": "hips, thighs, liver, sciatic nerve, sacrum",
-        "system": "locomotion, hepatic, the traveller's body",
-    },
-    "Capricorn": {
-        "region": "knees, bones, joints, teeth, skin, hair",
-        "system": "skeletal, structural, chronic",
-    },
-    "Aquarius": {
-        "region": "ankles, calves, circulation, electrical system",
-        "system": "nervous, circulatory, sudden/electrical",
-    },
-    "Pisces": {
-        "region": "feet, toes, lymphatic, immune system, the psyche",
-        "system": "immune, psychosomatic, the body's porous boundary",
-    },
-}
-
-
 ARABIC_PARTS = {
     "Pars Fortuna": {
         "day": ("Asc", "Moon", "Sun"),

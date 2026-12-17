@@ -26,10 +26,9 @@ each person needs to understand about the other.
 match (out of 36 points, via the two Moon-nakshatras); if asked for a kundli match,
 note the engine gives nakshatras for both — you can describe the nakshatra
 compatibility qualitatively and flag that a full 36-point Guna Milan is the formal
-method. **BaZi compatibility** = match the two **Day Master elements** and useful gods
-(does each supply what the other needs?), plus the zodiac-animal best/clash/harm.
+method.
 
-Synthesise across systems: if Western synastry, Vedic nakshatra, and BaZi elements all
+Synthesise across systems: if Western synastry and the Vedic nakshatras both
 say "easy warmth but low friction," that convergence is your honest headline.
 
 ## B. Forecasting — transits & periods — `mode:"transit"`
@@ -39,8 +38,8 @@ For "why is my life like this right now?", yearly forecasts, "is this a good yea
 - **Slow-planet transits carry the story**: Saturn (~2.5 yr/sign) = where life gets
   serious/tested; Jupiter (~1 yr/sign) = where it expands/opens; Pluto/Uranus/Neptune =
   deep, years-long transformations. Mars transits = short, hot triggers.
-- Cross-reference **Vedic dasha** (the active mahadasha/antardasha with dates) and the
-  **BaZi current luck pillar + annual Tai Sui** for a three-system timeline. When they
+- Cross-reference **Vedic dasha** (the active mahadasha/antardasha with dates) for a
+  two-system timeline. When they
   agree on a theme or a turning date, that's the trustworthy forecast.
 - **Always name the end date.** "This pressure eases when Saturn leaves the square around
   March 2027" is the certainty people came for. Knowing *when it stops* is the relief.
@@ -55,8 +54,6 @@ For "when should I marry / launch / sign / move?":
    and avoid Mercury-retrograde windows for contracts/launches.
 3. **Vedic muhurta**: traditionally avoid an afflicted Moon, prefer auspicious
    nakshatras (e.g. Pushya — the most auspicious — for most beginnings; Rohini, Hasta).
-4. **BaZi date selection**: choose a day whose elements are **favourable** to the
-   person's Day Master / useful god and that doesn't clash with their year animal.
 Give 2–3 ranked options with the reason for each — not one mystical decree.
 
 ### C.1 — Wedding muhurtham (Vedic, the most-asked electional)
@@ -87,9 +84,8 @@ one decree.
 - **Nakshatra**: Pushya, Hasta, Rohini, or the founder's own Janma Nakshatra
 - **Avoid**: Mercury retrograde, lunar eclipse, Rahu Kalam
 - **The inception chart is the company's chart** — recommend the founder
-  cast it (`mode:"event"`) and keep it for all future transits/dashas
-- **BaZi date selection**: day branch favourable to founder's year animal;
-  day element feeds the founder's Day Master
+  cast it (the default natal mode with the inception date, time and place) and
+  keep it for all future transits/dashas
 
 ### C.3 — Surgery muhurtha (medical astrology)
 
@@ -118,39 +114,6 @@ one decree.
 - **Venus** (the land, the home, the comfort) well-aspected
 - **Mars** not in the 4th (accidents, fires, disputes with neighbours)
 - **Rahu in the 4th** = traditional flag for property complications; check carefully
-
-## D. Horary (answering a specific question) — `mode:"horary"`
-
-Classical horary casts a chart for the *moment a question is asked*. The
-engine's `mode:"horary"` returns the chart plus a few classical signals
-(Ascendant + ruler, Moon + void-of-course status, planetary hour ruler,
-weekday ruler, big-six in houses).
-
-See `specialty-systems.md §2` for the full house-by-house method (which
-house rules which question), the lost-object rules, and the cardinal
-honesty about horary as the most interpretive branch.
-
-Classic uses: "Will my missing item be found?" (Moon + 2nd house), "Will I get this job?"
-(10th house lord's applying aspects to benefics), "Is my partner faithful?" (7th house lord
-+ Venus aspects), "Should I buy this house?" (4th house lord's strength and Moon's phase).
-
-**Prasna (Vedic horary)**: the querent's rising sign at the moment of asking is read exactly
-like a natal chart. The Moon's nakshatra and the lagna lord's condition answer the question.
-
-## E. Mundane & Event Charts (Q115 — nations, companies, elections)
-
-Any moment of inception has a chart: a country's independence (e.g., India: Aug 15, 1947,
-00:00 IST, New Delhi), a company's incorporation, a marriage ceremony, a product launch.
-Cast it like a natal chart. The 1st = the entity's identity; 10th = its public standing;
-7th = partners/adversaries; 2nd/8th = finances; 6th = employees and operational challenges.
-
-**Elections**: compare both candidates' transits and dashas against the nation's natal chart.
-Jupiter or Venus transiting the candidate's 10th/1st = public favour; Saturn to 10th = obstacle.
-Frame as indicators, not predictions — mundane astrology has wide orbs of uncertainty.
-
-**Market / financial**: Eclipse seasons + outer-planet ingresses (Jupiter entering a sign, Saturn
-changing sign) mark economic turning points. Uranus in Gemini (2025–2033): communication/tech
-disruption cycle. Track slow-planet sign changes for sector themes.
 
 ## The honest forecasting frame
 Forecasts describe **weather and seasons**, giving the person time to prepare and agency

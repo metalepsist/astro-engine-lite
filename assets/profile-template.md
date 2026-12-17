@@ -21,12 +21,11 @@ metadata:
 **Birth data** (the only thing needed to recompute everything):
 - Date: <YYYY-MM-DD>  Time: <HH:MM> (time_known: <true|false>)
 - Place: <city, country> — lat <±dd.dddd>, lng <±dd.dddd>, tz <IANA name>
-- Gender (BaZi only): <m|f|unknown>
+- Gender (Tibetan Mewa/Parkha only): <m|f|unknown>
 
 **Computed anchors** (cached for quick reference — recompute with the engine for any real reading):
 - Western Big Three: Sun <sign>, Moon <sign>, Rising <sign>
 - Vedic: Lagna <sign>, Janma Rashi <sign>, Nakshatra <name> pada <n>; current mahadasha <lord> (<start>–<end>)
-- BaZi: Day Master <pinyin> (<element>, <strength>); year animal <animal>; useful elements <…>
 
 **Notes from past readings:** <the central paradox, the question they keep asking, what landed>
 
@@ -35,7 +34,7 @@ To recompute: run python3 scripts/astro_engine.py --json with the birth data abo
 
 ## MEMORY.md pointer line
 ```
-- [Astrology profile — <name>](astro-profile-<person-kebab>.md) — <Sun>/<Moon>/<Rising>, DM <pinyin>; recompute via astrology skill
+- [Astrology profile — <name>](astro-profile-<person-kebab>.md) — <Sun>/<Moon>/<Rising>, Lagna <sign>; recompute via astrology skill
 ```
 
 ## Why cache the anchors

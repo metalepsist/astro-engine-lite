@@ -19,7 +19,7 @@ DEMO_INPUT: dict[str, Any] = {
     "lat": 40.7128,
     "lng": -74.0060,
     "tz": "America/New_York",
-    "systems": ["western", "vedic", "bazi"],
+    "systems": ["western", "vedic"],
     "gender": "male",
 }
 
@@ -27,7 +27,7 @@ DEMO_INPUT: dict[str, Any] = {
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(
         prog="astro-engine",
-        description="Deterministic astrology engine (Western, Vedic, BaZi). Prints the result as JSON.",
+        description="Deterministic astrology engine (Western, Vedic, numerology). Prints the result as JSON.",
         epilog=f"modes: {', '.join(MODES)}",
     )
     src = ap.add_mutually_exclusive_group()
@@ -41,8 +41,9 @@ def main(argv: list[str] | None = None) -> int:
             data = json.load(f)
     else:
         data = dict(DEMO_INPUT)
-    print(json.dumps(calculate_full_profile(data), indent=2, default=str))
-    return 0
+    result = calculate_full_profile(data)
+    print(json.dumps(result, indent=2, default=str))
+    return 2 if "supported_modes" in result else 0
 
 
 if __name__ == "__main__":

@@ -147,7 +147,7 @@ the four pada-syllables for the relevant nakshatra. Common application rules:
 - **Boys**: odd padas (1, 3) traditionally preferred; **girls**: even padas (2, 4).
 - **Combine** with the family's traditional naming letter (varies by region).
 - **Avoid** syllables of grahas to be pacified (e.g. don't start a name with "Sa" if Saturn is the worst planet in the chart).
-- For **businesses**: cast the inception chart (`mode:"event"`), then `namakaran` on its Moon.
+- For **businesses**: cast the inception chart (the default natal mode with the inception date), then `namakaran` on its Moon.
 
 ## 13. Mangal Dosha (Kuja Dosha) — the marriage flag
 
@@ -235,7 +235,6 @@ For "should I move abroad?" / "will I be more successful overseas?":
 - **Moon in a movable (cardinal) sign** or strong cardinal emphasis = a life of movement
 - **Rahu in 9th** = the soul's pull toward the uncharted
 - **Saturn in 12th** = the cost of foreign life (loneliness, slow start, but eventual depth)
-- For the *where*, use the **astrocartography** mode of the engine — see `specialty-systems.md §1`
 
 ## Reading recipe
 1. Lagna + its lord's placement → the life's frame and direction.
@@ -251,4 +250,4 @@ For "should I move abroad?" / "will I be more successful overseas?":
 11. **Naming question (Namakaran)**: use `namakaran(moon_lon_sidereal)` to get the syllable; see §12.
 12. **Money / business question**: 2/6/10/11 + active dasha → financial chapter.
 13. **Litigation / inheritance**: 6/8/10 + dasha of the relevant lord → likely timing and texture; avoid fuelling family conflict.
-14. **Foreign / relocation**: 9/12 + astrocartography planet lines → direction and timing.
+14. **Foreign / relocation**: 9/12 + the active dasha lord → whether and when life moves abroad.

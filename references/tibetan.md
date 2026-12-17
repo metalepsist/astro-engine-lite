@@ -17,14 +17,23 @@ user asks about Tibetan/Buddhist astrology, their Losar year sign, or Kalachakra
 
 ---
 
-## The Twelve Animals & Five Elements (same cycle as BaZi, shifted by 1 year)
+## The Twelve Animals & Five Elements
 
 The Tibetan year cycle follows the same 12 animals (Rat, Ox, Tiger, Rabbit, Dragon,
 Snake, Horse, Sheep/Goat, Monkey, Bird/Rooster, Dog, Pig) and five elements (Wood,
 Fire, Earth, Iron/Metal, Water), but the **Tibetan Losar (New Year)** falls in
-February–March (the same Lunar New Year as Chinese). The animal and element are
-therefore the same as the Chinese BaZi year animal — **use the BaZi engine's year
-pillar as the Tibetan year animal** (they share the sexagenary cycle base).
+February–March (usually near the Chinese Lunar New Year). The engine does not compute
+it; work it out from the birth year with the sexagenary cycle:
+
+- **Animal** = `(year − 4) mod 12` → 0 Rat, 1 Ox, 2 Tiger, 3 Rabbit, 4 Dragon, 5 Snake,
+  6 Horse, 7 Sheep, 8 Monkey, 9 Bird, 10 Dog, 11 Pig.
+- **Element** = `(year − 4) mod 10` → 0–1 Wood, 2–3 Fire, 4–5 Earth, 6–7 Iron, 8–9 Water
+  (even = male, odd = female year).
+- Born **before Losar** of that year (January to early March) → use the previous year.
+  Losar moves each year; if the birth date is close to it, say the sign is uncertain
+  and give both.
+
+Example: 1990 → (1990 − 4) mod 12 = 6 Horse, mod 10 = 6 Iron → Iron Horse.
 
 ---
 
@@ -106,8 +115,8 @@ Tibetan astrology is embedded in Dharma. Key differences from Western/Chinese fr
 
 ## Reading recipe (when a user asks about Tibetan/Buddhist astrology)
 
-1. Identify their birth year animal and element (same as BaZi — use the engine's year
-   pillar output directly).
+1. Identify their birth year animal and element (formula above; check the Losar
+   boundary for January–March births).
 2. Give the Tibetan framing of that animal and element's character qualities.
 3. State the current year's relationship to their birth year (Lung-ta rising, stable, or
    challenged) and what it means practically.

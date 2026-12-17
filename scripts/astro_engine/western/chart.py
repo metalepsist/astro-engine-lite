@@ -8,7 +8,7 @@ from ..angles import norm180, norm360
 from ..ephemeris import ascendant_mc, body_longitudes
 from ..planets import ALL_BODIES, ASPECT_BODIES, TEN_PLANETS, planet_block
 from ..zodiac import SIGNS, sign_of
-from .data import ANATOMY, ASPECTS, HOUSE_MEANINGS, SIGN_DATA
+from .data import ASPECTS, HOUSE_MEANINGS, SIGN_DATA
 
 
 def compute_aspects(
@@ -128,37 +128,3 @@ def equal_houses(asc_lon: float) -> dict[int, dict[str, Any]]:
         }
     return houses
 
-
-def anatomy_chart(planets_block: dict[str, dict[str, Any]]) -> dict[str, Any]:
-    """Body regions emphasised by a Western planet block (medical astrology).
-
-    Saturn or Mars in fall/detriment flags its sign's region as afflicted.
-    """
-    body_map = {}
-    afflicted_regions = []
-    for planet, data in planets_block.items():
-        sign = data.get("sign")
-        info = ANATOMY.get(sign, {}) if sign else {}
-        if not info:
-            continue
-        body_map[planet] = {
-            "sign": sign,
-            "region": info["region"],
-            "system": info["system"],
-            "house": data.get("house"),
-        }
-        if planet in ("Saturn", "Mars") and data.get("dignity") in (
-            "fall",
-            "detriment",
-        ):
-            afflicted_regions.append({"planet": planet, "sign": sign, "region": info["region"]})
-    return {
-        "body_regions": body_map,
-        "afflicted_regions": afflicted_regions,
-        "surgery_avoidance_note": (
-            "Medical astrology rule: avoid elective surgery when the Moon "
-            "transits the sign ruling the body part (e.g. don't operate on "
-            "the throat when Moon is in Taurus). Also avoid during lunar "
-            "eclipses, and prefer Moon in a fixed sign for stable outcomes."
-        ),
-    }

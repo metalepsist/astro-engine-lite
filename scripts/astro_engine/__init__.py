@@ -1,4 +1,4 @@
-"""astro_engine — deterministic Western, Vedic and BaZi chart calculations.
+"""astro_engine — deterministic Western and Vedic chart calculations and numerology.
 
 Pure standard library (Python 3.10+); no third-party ephemeris is used.
 
@@ -14,7 +14,6 @@ from __future__ import annotations
 
 from . import clock
 from .angles import midpoint_lon, norm180, norm360
-from .bazi.chart import bazi_chart, tai_sui, ten_god
 from .ephemeris import (
     ascendant_mc,
     ayanamsha_lahiri,
@@ -28,12 +27,12 @@ from .ephemeris import (
 from .inputs import normalize_birth, to_utc
 from .numerology import numerology
 from .planets import dignity_western
-from .profile import MODES, calculate_full_profile, event_chart
+from .profile import MODES, calculate_full_profile, unsupported_mode
 from .vedic.chart import vedic_chart, vimshottari
 from .vedic.panchang import panchang_elements
 from .vedic.specialty import kaalsarpa_dosha, mangal_dosha, namakaran
 from .vedic.vargas import navamsa_chart, varga_chart
-from .western.chart import anatomy_chart, compute_aspects, equal_houses, western_chart
+from .western.chart import compute_aspects, equal_houses, western_chart
 from .western.patterns import detect_aspect_patterns
 from .western.points import (
     black_moon_lilith,
@@ -45,7 +44,6 @@ from .western.points import (
     vertex,
 )
 from .western.relationships import compatibility_score, composite_chart, synastry
-from .western.specialty import astrocartography, horary, planetary_hours
 from .western.timing import (
     life_phase,
     lunar_return,
@@ -57,17 +55,14 @@ from .western.timing import (
 )
 from .zodiac import SIGNS, sign_of, whole_sign_house
 
-__version__ = "2.5.0"
+__version__ = "3.0.0"
 
 __all__ = [
     "MODES",
     "SIGNS",
     "__version__",
-    "anatomy_chart",
     "ascendant_mc",
-    "astrocartography",
     "ayanamsha_lahiri",
-    "bazi_chart",
     "black_moon_lilith",
     "body_longitudes",
     "calculate_full_profile",
@@ -79,10 +74,8 @@ __all__ = [
     "detect_aspect_patterns",
     "dignity_western",
     "equal_houses",
-    "event_chart",
     "fixed_star_conjunctions",
     "gmst_deg",
-    "horary",
     "jd_to_datetime",
     "julian_day",
     "kaalsarpa_dosha",
@@ -100,18 +93,16 @@ __all__ = [
     "obliquity",
     "panchang_elements",
     "part_of_fortune",
-    "planetary_hours",
     "planetary_return",
     "secondary_progressions",
     "sign_of",
     "solar_return",
     "synastry",
-    "tai_sui",
-    "ten_god",
     "to_utc",
     "transit_to_natal_aspects",
     "transits",
     "tropical_longitudes",
+    "unsupported_mode",
     "upcoming_moon_phases",
     "varga_chart",
     "vedic_chart",
