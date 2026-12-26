@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Entry point: ``python3 scripts/astro_engine.py --json '<birth data>'``.
+"""Entry point: ``python3 scripts/sky_machine.py --json '<birth data>'``.
 
-The engine is the ``astro_engine`` package next to this file (standard library only).
+The engine is the ``sky_machine`` package next to this file (standard library only).
 It prints the computed chart as JSON.
 """
 
@@ -18,6 +18,6 @@ _HERE = Path(__file__).resolve().parent
 if str(_HERE) not in sys.path:
     sys.path.insert(0, str(_HERE))
 
-from astro_engine.cli import main  # noqa: E402
+from sky_machine.cli import main  # noqa: E402
 
 raise SystemExit(main())

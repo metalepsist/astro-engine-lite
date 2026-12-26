@@ -29,7 +29,7 @@ metadata:
 
 **Notes from past readings:** <the central paradox, the question they keep asking, what landed>
 
-To recompute: run python3 scripts/astro_engine.py --json with the birth data above.
+To recompute: run python3 scripts/sky_machine.py --json with the birth data above.
 ```
 
 ## MEMORY.md pointer line

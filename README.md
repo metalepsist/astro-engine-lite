@@ -1,4 +1,4 @@
-# astro-engine-lite
+# sky-machine-lite
 
 An astrology skill for AI agents. It calculates charts from birth data with a
 deterministic ephemeris built on the Python standard library, then reads them

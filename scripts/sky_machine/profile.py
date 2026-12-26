@@ -276,7 +276,7 @@ def calculate_full_profile(data: BirthData) -> dict[str, Any]:
     An unknown mode is not computed: the result is ``{"error", "mode",
     "supported_modes"}`` instead of a chart.
 
-    ``data`` is normalised in place (see :func:`~astro_engine.inputs.normalize_birth`).
+    ``data`` is normalised in place (see :func:`~sky_machine.inputs.normalize_birth`).
     The clock is pinned for the duration of the call so every "current"
     flag in one result refers to the same instant.
     """

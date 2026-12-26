@@ -97,7 +97,7 @@ the engine in `western` mode and keep it light. Scale depth to what they asked f
 Run the engine from the skill directory (the folder that holds this SKILL.md):
 
 ```bash
-python3 scripts/astro_engine.py --json '<birth_data_json>'
+python3 scripts/sky_machine.py --json '<birth_data_json>'
 ```
 
 It uses only the Python standard library (Python 3.10+) and prints the chart as JSON.
