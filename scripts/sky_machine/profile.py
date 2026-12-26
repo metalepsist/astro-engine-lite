@@ -11,7 +11,6 @@ from . import clock
 from .angles import norm360
 from .ephemeris import ascendant_mc, body_longitudes, julian_day
 from .inputs import BirthData, local_datetime, normalize_birth, to_utc
-from .numerology import numerology
 from .vedic.chart import vedic_chart
 from .vedic.panchang import panchang_elements
 from .vedic.specialty import kaalsarpa_dosha, mangal_dosha
@@ -157,11 +156,6 @@ def _mode_navamsa(b: _Birth, result: dict[str, Any]) -> None:
     result["vedic_brief"] = vedic_chart(b.jd, b.lat, b.lng, b.local, b.time_known)
 
 
-def _mode_numerology(b: _Birth, result: dict[str, Any]) -> None:
-    d = b.data
-    result["numerology"] = numerology(d["year"], d["month"], d["day"], d.get("full_name", ""))
-
-
 def _mode_moon_phase(b: _Birth, result: dict[str, Any]) -> None:
     result["moon_phase"] = moon_phase(b.jd)
     result["upcoming_moon_phases"] = upcoming_moon_phases(b.jd, count=4)
@@ -235,12 +229,6 @@ def _mode_natal(b: _Birth, result: dict[str, Any]) -> None:
         except Exception:
             pass
 
-    if b.data.get("include_numerology"):
-        try:
-            _mode_numerology(b, result)
-        except Exception:
-            pass
-
 
 MODES: dict[str, Callable[[_Birth, dict[str, Any]], None]] = {
     "natal": _mode_natal,
@@ -255,7 +243,6 @@ MODES: dict[str, Callable[[_Birth, dict[str, Any]], None]] = {
     "varga": _mode_varga,
     "panchang": _mode_panchang,
     "moon_phase": _mode_moon_phase,
-    "numerology": _mode_numerology,
     "progressions": _mode_progressions,
     "transit_natal_aspects": _mode_transit_natal_aspects,
 }

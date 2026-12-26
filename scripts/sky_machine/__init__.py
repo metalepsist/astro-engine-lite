@@ -1,4 +1,4 @@
-"""sky_machine — deterministic Western and Vedic chart calculations and numerology.
+"""sky_machine — deterministic Western and Vedic chart calculations.
 
 Pure standard library (Python 3.10+); no third-party ephemeris is used.
 
@@ -25,7 +25,6 @@ from .ephemeris import (
     tropical_longitudes,
 )
 from .inputs import normalize_birth, to_utc
-from .numerology import numerology
 from .planets import dignity_western
 from .profile import MODES, calculate_full_profile, unsupported_mode
 from .vedic.chart import vedic_chart, vimshottari
@@ -55,7 +54,7 @@ from .western.timing import (
 )
 from .zodiac import SIGNS, sign_of, whole_sign_house
 
-__version__ = "3.0.0"
+__version__ = "4.0.0"
 
 __all__ = [
     "MODES",
@@ -89,7 +88,6 @@ __all__ = [
     "norm180",
     "norm360",
     "normalize_birth",
-    "numerology",
     "obliquity",
     "panchang_elements",
     "part_of_fortune",

@@ -27,7 +27,7 @@ DEMO_INPUT: dict[str, Any] = {
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(
         prog="sky-machine",
-        description="Deterministic astrology engine (Western, Vedic, numerology). Prints the result as JSON.",
+        description="Deterministic astrology engine (Western, Vedic). Prints the result as JSON.",
         epilog=f"modes: {', '.join(MODES)}",
     )
     src = ap.add_mutually_exclusive_group()
