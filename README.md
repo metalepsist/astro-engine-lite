@@ -18,4 +18,12 @@ horary, astrocartography, planetary hours and event charts.
 - references/: interpretation rulesets
 - assets/: template for saving a birth profile to memory
 
+To use it as a Claude Code skill, clone it into your skills folder, then call it with `/sky-machine-lite`.
+
+```sh
+git clone https://github.com/metalepsist/sky-machine-lite.git ~/.claude/skills/sky-machine-lite
+```
+
+If you installed the skill under its old name, rename the folder `~/.claude/skills/astrology` to `~/.claude/skills/sky-machine-lite`.
+
 License: MIT (see LICENSE).

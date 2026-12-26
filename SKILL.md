@@ -1,6 +1,6 @@
 ---
-name: astrology
-description: 서양·베딕 점성술, 티베트 점성술, 시너스트리·컴포짓 차트를 풀이해요.
+name: sky-machine-lite
+description: 서양·베딕 점성술 차트와 궁합(시너스트리·컴포짓 차트)만 계산하는 가벼운 점성술 스킬로, 티베트 점성술도 풀이해요.
 when_to_use: >-
   출생 차트(natal chart), 별자리 빅3(태양·달·상승궁), 하우스·애스펙트·애스펙트 패턴(그랜드
   트라인, T-스퀘어, 요드), Part of Fortune, Vertex, 릴리스, 키론을 물을 때. "트랜짓으로 보는
@@ -13,7 +13,7 @@ allowed-tools: Bash(python3 *)
 argument-hint: "[birth details, or a question like 'am I compatible with…']"
 metadata:
   author: getbamboo
-  version: "4.0.0"
+  version: "5.0.0"
   category: divination
 ---
 
